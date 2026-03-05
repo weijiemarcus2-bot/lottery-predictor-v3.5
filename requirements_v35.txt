@@ -1,0 +1,15 @@
+# 彩票预测系统 v3.5 - 深度多头架构
+# Lottery Prediction System v3.5 - Deep Multi-Head Architecture
+
+# 核心依赖
+torch>=2.0.0          # PyTorch 深度学习框架
+numpy>=1.24.0         # 数值计算
+requests>=2.28.0      # API 数据加载（可选）
+
+# 可选依赖（用于高级功能）
+# scikit-learn>=1.2.0  # 传统机器学习模型
+# pandas>=2.0.0        # 数据处理
+# matplotlib>=3.7.0    # 可视化
+
+# Python 版本要求
+# Python 3.8+

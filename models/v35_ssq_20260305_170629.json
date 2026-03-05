@@ -1,0 +1,13 @@
+{
+  "lottery_type": "ssq",
+  "red_max": 33,
+  "red_count": 6,
+  "blue_max": 16,
+  "blue_count": 1,
+  "training_epochs": 20,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "training_time": 2.249805,
+  "data_size": 100,
+  "timestamp": "20260305_170629"
+}
